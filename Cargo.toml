@@ -1,0 +1,9 @@
+[package]
+name = "kodeus"
+version = "0.0.1"
+edition = "2024"
+description = "Reserved crate name."
+license = "MIT"
+readme = "README.md"
+
+[dependencies]
